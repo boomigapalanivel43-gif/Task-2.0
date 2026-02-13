@@ -1,0 +1,73 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.all{
+    background-color:gray;
+    color: whitesmoke;
+}
+h1,ul,li{
+    display: inline;
+}
+h1{
+    color: black;
+}
+ul{
+    margin-left: 640px;
+}
+li:hover{
+    cursor: pointer;
+    color: black;
+}
+input{
+    width: 35%;
+    padding: 10px;
+}
+.search{
+    margin: 10px;
+}
+.image1{
+    border-style: solid;
+    border-width: 3px;
+    margin-left: 30px;
+    border-color: darkred;
+    display: inline-block;
+    width: 300px;
+    background-color: skyblue;
+    padding: 5px;
+}
+p:hover{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+}
+.image2{
+    border-style: solid;
+    border-width: 3px;
+    margin-left: 30px;
+    border-color: darkred;
+    display: inline-block;
+    width: 300px;
+    background-color: skyblue;
+    padding: 5px;
+}
+p:hover{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+}
+.image3{
+    border-style: solid;
+    border-width: 3px;
+    margin-left: 30px;
+    border-color: darkred;
+    display: inline-block;
+    width: 300px;
+    background-color: skyblue;
+    padding: 5px;
+}
+p:hover{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+}
